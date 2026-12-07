@@ -1,95 +1,95 @@
 {
- "created": "2026-12-06T15:51:56.791269+00:00",
+ "created": "2026-12-07T08:03:39.512223+00:00",
  "prop_cal": {
-  "a": 4.25230987482482,
-  "b": 0.15935894435339673,
-  "bias": 1.012948421881453,
-  "n": 4247
+  "a": 4.216849769201956,
+  "b": 0.16106086493397614,
+  "bias": 1.0124477663894234,
+  "n": 4378
  },
  "sd": {
-  "FG_margin": 14.447453993922771,
-  "FG_total": 18.91890442614494,
-  "team_pts": 11.902715400653687,
-  "H1_margin": 11.227722649244813,
-  "H1_total": 12.41181278119963,
-  "Q1_margin": 8.398117561844536,
-  "Q1_total": 8.345020279317938
+  "FG_margin": 14.465054404512077,
+  "FG_total": 18.895138056164576,
+  "team_pts": 11.898698008020874,
+  "H1_margin": 11.219361031191399,
+  "H1_total": 12.423153952461329,
+  "Q1_margin": 8.389305885254629,
+  "Q1_total": 8.353361950524398
  },
  "frac": {
-  "H1_margin": 0.7263136198833013,
-  "H1_total": 0.5050002264957378,
-  "Q1_margin": 0.36808680747025946,
-  "Q1_total": 0.2540003144293773
+  "H1_margin": 0.7364885489914402,
+  "H1_total": 0.5048810582038661,
+  "Q1_margin": 0.3716950200700615,
+  "Q1_total": 0.25395300704496304
  },
- "hca": 1.434657023871105,
- "b2b": -1.8490560033102936,
+ "hca": 1.410682700194079,
+ "b2b": -1.8344898566534946,
  "ratings": {
-  "ATL": 2.07579112206569,
-  "BKN": -7.034055940661059,
-  "BOS": 6.655613482144438,
-  "CHA": -1.7094741125333983,
-  "CHI": -3.7363138057734533,
-  "CLE": 0.82277171151968,
-  "DAL": -2.2545612863636024,
-  "DEN": 1.5185934929133027,
-  "DET": 4.822827186342016,
-  "GS": -1.0000844482470683,
-  "HOU": 6.106717771903487,
-  "IND": -4.202703203814665,
-  "LAC": -1.8899007465618867,
-  "LAL": 2.737220347799756,
-  "MEM": 0.944983379666604,
-  "MIA": 2.0521315947830403,
-  "MIL": -5.111809136511427,
-  "MIN": 5.048825467518626,
-  "NO": -4.845696254230068,
-  "NY": 4.72528903538357,
-  "OKC": 4.957661635703819,
-  "ORL": -0.3976307256540109,
-  "PHI": 0.4277942750537399,
-  "PHX": -0.18262250894681406,
-  "POR": 2.3349832499689054,
-  "SA": 7.870373573554194,
-  "SAC": -9.154685662292,
-  "TOR": 1.4796911001880646,
-  "UTAH": -5.330354852152791,
-  "WSH": -7.731375742766721
+  "ATL": 2.0283807838435504,
+  "BKN": -7.099476458971319,
+  "BOS": 6.627618338705905,
+  "CHA": -1.6644094761961916,
+  "CHI": -3.8281948673355424,
+  "CLE": 0.32574315690132655,
+  "DAL": -2.21299957186603,
+  "DEN": 1.5837137877406873,
+  "DET": 4.834718630900447,
+  "GS": -0.9258628512148854,
+  "HOU": 6.229839285895848,
+  "IND": -4.294376243666762,
+  "LAC": -1.6239884878521158,
+  "LAL": 3.0021749206186894,
+  "MEM": 0.945013682506337,
+  "MIA": 2.0200550557935353,
+  "MIL": -5.898737669784705,
+  "MIN": 4.837138589059658,
+  "NO": -4.786343028497505,
+  "NY": 4.1836939535684845,
+  "OKC": 4.756340554726079,
+  "ORL": 0.08605314887136113,
+  "PHI": 0.34288055963378905,
+  "PHX": -0.18928502083402093,
+  "POR": 2.323927257610374,
+  "SA": 7.87639496815034,
+  "SAC": -9.135887586490421,
+  "TOR": 1.4329721987786672,
+  "UTAH": -4.538670271009952,
+  "WSH": -7.238427339585683
  },
  "games": [
   {
    "game": {
-    "id": "401937096",
-    "start": "2026-12-06T20:30:00+00:00",
-    "home": "HOU",
-    "away": "PHX",
+    "id": "401937103",
+    "start": "2026-12-08T00:00:00+00:00",
+    "home": "IND",
+    "away": "MIA",
     "neutral": false,
     "odds": {
      "provider": "DraftKings",
-     "spread": -9.5,
-     "total": 220.5,
-     "spread_home_line": -9.5,
-     "spread_home_odds": 1.8695652173913042,
-     "spread_away_odds": 1.9523809523809523,
-     "spread_open_home_line": -8.5,
-     "total_line": 220.5,
+     "spread": -1.5,
+     "total": 236.5,
+     "spread_home_line": -1.5,
+     "spread_home_odds": 1.9090909090909092,
+     "spread_away_odds": 1.9090909090909092,
+     "spread_open_home_line": -1.5,
+     "total_line": 236.5,
      "over_odds": 1.9090909090909092,
      "under_odds": 1.9090909090909092,
-     "total_open_line": 220.5,
-     "ml_home": 1.228310502283105,
-     "ml_away": 4.41
+     "total_open_line": 237.5,
+     "ml_home": 1.8403361344537816,
+     "ml_away": 2.01
     }
    },
    "proj": {
     "gap_margin": false,
     "gap_total": false,
-    "model_margin": 9.999697304721405,
-    "model_total": 221.5319060021453,
-    "market_margin": 10.5768960386127,
-    "market_total": 220.5,
-    "margin": 10.403736418445312,
-    "total": 220.8095718006436,
-    "home_pts": 115.60665410954445,
-    "away_pts": 105.20291769109915,
+    "model_margin": -3.8592085992662177,
+    "model_total": 236.86389081444904,
+    "market_margin": 1.149633304002913,
+    "market_total": 236.5,
+    "margin": -0.3530192669778264,
+    "total": 236.60916724433469,
+    "home_pts": 118.12807398867842,
+    "away_pts": 118.48109325565626,
     "b2b_home": false,
     "b2b_away": false,
     "anchored_m": true,
@@ -97,611 +97,612 @@
     "anomalies": [],
     "players": [
      {
-      "athlete_id": "3202",
-      "name": "Kevin Durant",
-      "team": "HOU",
-      "mu": 20.5,
-      "sd": 7.52,
-      "min": 32.9,
-      "ppm": 0.631,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "4432639",
-      "name": "Jabari Smith Jr.",
-      "team": "HOU",
-      "mu": 14.5,
-      "sd": 6.56,
-      "min": 30.5,
-      "ppm": 0.481,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "4871144",
-      "name": "Alperen Sengun",
-      "team": "HOU",
-      "mu": 21.77,
-      "sd": 7.72,
-      "min": 33.1,
-      "ppm": 0.665,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "2991230",
-      "name": "Fred VanVleet",
-      "team": "HOU",
-      "mu": 13.26,
-      "sd": 6.36,
-      "min": 29.9,
-      "ppm": 0.448,
-      "games": 18,
-      "status": ""
-     },
-     {
-      "athlete_id": "4684740",
-      "name": "Amen Thompson",
-      "team": "HOU",
-      "mu": 17.29,
-      "sd": 7.01,
-      "min": 32.8,
-      "ppm": 0.533,
+      "athlete_id": "3149673",
+      "name": "Pascal Siakam",
+      "team": "IND",
+      "mu": 24.11,
+      "sd": 8.1,
+      "min": 31.8,
+      "ppm": 0.713,
       "games": 21,
       "status": ""
      },
      {
-      "athlete_id": "4433192",
-      "name": "Tari Eason",
-      "team": "HOU",
-      "mu": 9.62,
-      "sd": 5.79,
-      "min": 22.6,
-      "ppm": 0.431,
-      "games": 22,
-      "status": "day-to-day"
-     },
-     {
-      "athlete_id": "3102529",
-      "name": "Clint Capela",
-      "team": "HOU",
-      "mu": 2.41,
-      "sd": 4.64,
-      "min": 11.3,
-      "ppm": 0.216,
-      "games": 8,
-      "status": ""
-     },
-     {
-      "athlete_id": "2990992",
-      "name": "Marcus Smart",
-      "team": "HOU",
-      "mu": 6.43,
-      "sd": 5.28,
-      "min": 22.6,
-      "ppm": 0.288,
-      "games": 16,
-      "status": ""
-     },
-     {
-      "athlete_id": "3037789",
-      "name": "Bogdan Bogdanovic",
-      "team": "HOU",
-      "mu": 4.72,
-      "sd": 5.0,
-      "min": 11.9,
-      "ppm": 0.401,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4711272",
-      "name": "Reed Sheppard",
-      "team": "HOU",
-      "mu": 8.71,
-      "sd": 5.64,
-      "min": 18.7,
-      "ppm": 0.471,
-      "games": 19,
-      "status": ""
-     },
-     {
-      "athlete_id": "2991235",
-      "name": "Steven Adams",
-      "team": "HOU",
-      "mu": 3.86,
-      "sd": 4.87,
-      "min": 14.9,
-      "ppm": 0.261,
-      "games": 7,
-      "status": ""
-     },
-     {
-      "athlete_id": "3155526",
-      "name": "Dillon Brooks",
-      "team": "PHX",
-      "mu": 14.88,
-      "sd": 6.62,
-      "min": 28.9,
-      "ppm": 0.541,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4066383",
-      "name": "Miles Bridges",
-      "team": "PHX",
-      "mu": 13.13,
-      "sd": 6.35,
-      "min": 29.1,
-      "ppm": 0.475,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "5203685",
-      "name": "Khaman Maluach",
-      "team": "PHX",
-      "mu": 7.54,
-      "sd": 5.45,
-      "min": 18.8,
-      "ppm": 0.422,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "3136193",
-      "name": "Devin Booker",
-      "team": "PHX",
-      "mu": 23.57,
-      "sd": 8.01,
-      "min": 35.6,
-      "ppm": 0.696,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4437244",
-      "name": "Jalen Green",
-      "team": "PHX",
-      "mu": 12.68,
-      "sd": 6.27,
-      "min": 27.4,
-      "ppm": 0.487,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "4601023",
-      "name": "Oso Ighodaro",
-      "team": "PHX",
-      "mu": 6.24,
-      "sd": 5.25,
-      "min": 25.0,
-      "ppm": 0.263,
-      "games": 19,
-      "status": ""
-     },
-     {
-      "athlete_id": "4888725",
-      "name": "Ryan Dunn",
-      "team": "PHX",
-      "mu": 3.79,
-      "sd": 4.86,
-      "min": 13.2,
-      "ppm": 0.301,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4278402",
-      "name": "Jordan Goodwin",
-      "team": "PHX",
-      "mu": 7.66,
-      "sd": 5.47,
-      "min": 21.6,
-      "ppm": 0.373,
+      "athlete_id": "4017837",
+      "name": "Ivica Zubac",
+      "team": "IND",
+      "mu": 11.55,
+      "sd": 6.08,
+      "min": 26.1,
+      "ppm": 0.416,
       "games": 17,
       "status": ""
      },
      {
-      "athlete_id": "4278585",
-      "name": "Collin Gillespie",
-      "team": "PHX",
-      "mu": 10.34,
-      "sd": 5.9,
-      "min": 25.3,
+      "athlete_id": "3133603",
+      "name": "Kelly Oubre Jr.",
+      "team": "IND",
+      "mu": 14.92,
+      "sd": 6.62,
+      "min": 26.5,
+      "ppm": 0.529,
+      "games": 20,
+      "status": ""
+     },
+     {
+      "athlete_id": "4395712",
+      "name": "Andrew Nembhard",
+      "team": "IND",
+      "mu": 14.45,
+      "sd": 6.54,
+      "min": 32.3,
+      "ppm": 0.421,
+      "games": 18,
+      "status": ""
+     },
+     {
+      "athlete_id": "2580365",
+      "name": "Larry Nance Jr.",
+      "team": "IND",
+      "mu": 4.59,
+      "sd": 4.96,
+      "min": 10.6,
+      "ppm": 0.409,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "4278355",
+      "name": "Obi Toppin",
+      "team": "IND",
+      "mu": 10.9,
+      "sd": 5.97,
+      "min": 19.1,
+      "ppm": 0.536,
+      "games": 19,
+      "status": ""
+     },
+     {
+      "athlete_id": "5106060",
+      "name": "Jarace Walker",
+      "team": "IND",
+      "mu": 4.69,
+      "sd": 4.97,
+      "min": 13.7,
+      "ppm": 0.32,
+      "games": 19,
+      "status": ""
+     },
+     {
+      "athlete_id": "4592829",
+      "name": "Quenton Jackson",
+      "team": "IND",
+      "mu": 9.18,
+      "sd": 5.7,
+      "min": 19.7,
+      "ppm": 0.438,
+      "games": 21,
+      "status": "out"
+     },
+     {
+      "athlete_id": "4398207",
+      "name": "Jalen Slawson",
+      "team": "IND",
+      "mu": 5.18,
+      "sd": 5.05,
+      "min": 14.7,
+      "ppm": 0.33,
+      "games": 19,
+      "status": ""
+     },
+     {
+      "athlete_id": "4065731",
+      "name": "Jay Huff",
+      "team": "IND",
+      "mu": 8.04,
+      "sd": 5.51,
+      "min": 14.6,
+      "ppm": 0.516,
+      "games": 17,
+      "status": ""
+     },
+     {
+      "athlete_id": "4396909",
+      "name": "Aaron Nesmith",
+      "team": "IND",
+      "mu": 11.88,
+      "sd": 6.13,
+      "min": 30.5,
+      "ppm": 0.366,
+      "games": 19,
+      "status": ""
+     },
+     {
+      "athlete_id": "5105854",
+      "name": "Braden Smith",
+      "team": "IND",
+      "mu": 6.01,
+      "sd": 5.18,
+      "min": 19.7,
+      "ppm": 0.286,
+      "games": 13,
+      "status": ""
+     },
+     {
+      "athlete_id": "2530530",
+      "name": "T.J. McConnell",
+      "team": "IND",
+      "mu": 9.09,
+      "sd": 5.68,
+      "min": 14.7,
+      "ppm": 0.581,
+      "games": 9,
+      "status": ""
+     },
+     {
+      "athlete_id": "3032977",
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "mu": 28.9,
+      "sd": 8.87,
+      "min": 32.7,
+      "ppm": 0.878,
+      "games": 20,
+      "status": "day-to-day"
+     },
+     {
+      "athlete_id": "3059319",
+      "name": "Andrew Wiggins",
+      "team": "MIA",
+      "mu": 8.23,
+      "sd": 5.54,
+      "min": 23.6,
+      "ppm": 0.345,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "4066261",
+      "name": "Bam Adebayo",
+      "team": "MIA",
+      "mu": 19.81,
+      "sd": 7.41,
+      "min": 34.7,
+      "ppm": 0.567,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "6475",
+      "name": "Klay Thompson",
+      "team": "MIA",
+      "mu": 15.96,
+      "sd": 6.79,
+      "min": 26.4,
+      "ppm": 0.6,
+      "games": 20,
+      "status": ""
+     },
+     {
+      "athlete_id": "4278053",
+      "name": "Davion Mitchell",
+      "team": "MIA",
+      "mu": 16.9,
+      "sd": 6.94,
+      "min": 36.5,
+      "ppm": 0.459,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "3064482",
+      "name": "Bobby Portis",
+      "team": "MIA",
+      "mu": 6.84,
+      "sd": 5.32,
+      "min": 17.2,
+      "ppm": 0.395,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "3899664",
+      "name": "Simone Fontecchio",
+      "team": "MIA",
+      "mu": 4.66,
+      "sd": 4.97,
+      "min": 11.1,
+      "ppm": 0.415,
+      "games": 11,
+      "status": ""
+     },
+     {
+      "athlete_id": "4431772",
+      "name": "Myron Gardner",
+      "team": "MIA",
+      "mu": 4.12,
+      "sd": 4.88,
+      "min": 11.8,
+      "ppm": 0.348,
+      "games": 15,
+      "status": ""
+     },
+     {
+      "athlete_id": "4997528",
+      "name": "Nikola Jovic",
+      "team": "MIA",
+      "mu": 3.21,
+      "sd": 4.73,
+      "min": 11.5,
+      "ppm": 0.277,
+      "games": 12,
+      "status": ""
+     },
+     {
+      "athlete_id": "4601025",
+      "name": "Pelle Larsson",
+      "team": "MIA",
+      "mu": 10.22,
+      "sd": 5.86,
+      "min": 26.4,
+      "ppm": 0.384,
+      "games": 18,
+      "status": "day-to-day"
+     },
+     {
+      "athlete_id": "5107157",
+      "name": "Ryan Conwell",
+      "team": "MIA",
+      "mu": 8.9,
+      "sd": 5.65,
+      "min": 23.1,
+      "ppm": 0.383,
+      "games": 19,
+      "status": ""
+     }
+    ]
+   },
+   "inj": {
+    "home": [
+     0.8231999999999995,
+     [
+      {
+       "name": "Quenton Jackson",
+       "status": "out",
+       "impact": 0.8
+      }
+     ]
+    ],
+    "away": [
+     1.8677400000000002,
+     [
+      {
+       "name": "Pelle Larsson",
+       "status": "day-to-day",
+       "impact": 0.1
+      },
+      {
+       "name": "Giannis Antetokounmpo",
+       "status": "day-to-day",
+       "impact": 1.8
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "game": {
+    "id": "401937104",
+    "start": "2026-12-08T00:30:00+00:00",
+    "home": "TOR",
+    "away": "CHA",
+    "neutral": false,
+    "odds": {
+     "provider": "DraftKings",
+     "spread": -6.5,
+     "total": 210.5,
+     "spread_home_line": -6.5,
+     "spread_home_odds": 1.9615384615384617,
+     "spread_away_odds": 1.8620689655172413,
+     "spread_open_home_line": -6.5,
+     "total_line": 210.5,
+     "over_odds": 1.9090909090909092,
+     "under_odds": 1.9090909090909092,
+     "total_open_line": 210.5,
+     "ml_home": 1.4219409282700421,
+     "ml_away": 2.96
+    }
+   },
+   "proj": {
+    "gap_margin": false,
+    "gap_total": false,
+    "model_margin": 2.471624375168939,
+    "model_total": 217.59913051035036,
+    "market_margin": 6.30603888836116,
+    "market_total": 210.5,
+    "margin": 5.155714534403493,
+    "total": 212.6297391531051,
+    "home_pts": 108.8927268437543,
+    "away_pts": 103.7370123093508,
+    "b2b_home": false,
+    "b2b_away": false,
+    "anchored_m": true,
+    "anchored_t": true,
+    "anomalies": [],
+    "players": [
+     {
+      "athlete_id": "4395625",
+      "name": "RJ Barrett",
+      "team": "TOR",
+      "mu": 20.96,
+      "sd": 7.59,
+      "min": 35.3,
+      "ppm": 0.603,
+      "games": 14,
+      "status": "out"
+     },
+     {
+      "athlete_id": "4433134",
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "mu": 29.58,
+      "sd": 8.98,
+      "min": 36.6,
+      "ppm": 0.821,
+      "games": 15,
+      "status": ""
+     },
+     {
+      "athlete_id": "3134908",
+      "name": "Jakob Poeltl",
+      "team": "TOR",
+      "mu": 10.58,
+      "sd": 5.92,
+      "min": 27.7,
+      "ppm": 0.387,
+      "games": 19,
+      "status": ""
+     },
+     {
+      "athlete_id": "4395724",
+      "name": "Immanuel Quickley",
+      "team": "TOR",
+      "mu": 17.81,
+      "sd": 7.09,
+      "min": 33.4,
+      "ppm": 0.54,
+      "games": 18,
+      "status": ""
+     },
+     {
+      "athlete_id": "4431893",
+      "name": "Jamison Battle",
+      "team": "TOR",
+      "mu": 9.26,
+      "sd": 5.71,
+      "min": 21.8,
       "ppm": 0.43,
       "games": 21,
       "status": ""
      },
      {
-      "athlete_id": "3913174",
-      "name": "Luke Kennard",
-      "team": "PHX",
-      "mu": 7.11,
-      "sd": 5.39,
-      "min": 18.0,
-      "ppm": 0.416,
-      "games": 20,
+      "athlete_id": "5093267",
+      "name": "Collin Murray-Boyles",
+      "team": "TOR",
+      "mu": 10.26,
+      "sd": 5.87,
+      "min": 25.1,
+      "ppm": 0.415,
+      "games": 18,
       "status": ""
-     }
-    ]
-   },
-   "inj": {
-    "home": [
-     0.24569999999999978,
-     [
-      {
-       "name": "Tari Eason",
-       "status": "day-to-day",
-       "impact": 0.2
-      }
-     ]
-    ],
-    "away": [
-     2.5214,
-     [
-      {
-       "name": "Dejounte Murray",
-       "status": "out",
-       "impact": 1.1
-      },
-      {
-       "name": "Mark Williams",
-       "status": "out",
-       "impact": 1.4
-      }
-     ]
-    ]
-   }
-  },
-  {
-   "game": {
-    "id": "401937097",
-    "start": "2026-12-06T22:00:00+00:00",
-    "home": "UTAH",
-    "away": "MIL",
-    "neutral": false,
-    "odds": {
-     "provider": "DraftKings",
-     "spread": -3.5,
-     "total": 231.5,
-     "spread_home_line": -3.5,
-     "spread_home_odds": 1.9090909090909092,
-     "spread_away_odds": 1.9090909090909092,
-     "spread_open_home_line": -2.5,
-     "total_line": 231.5,
-     "over_odds": 1.9345794392523366,
-     "under_odds": 1.8849557522123894,
-     "total_open_line": 232.5,
-     "ml_home": 1.6756756756756757,
-     "ml_away": 2.24
-    }
-   },
-   "proj": {
-    "gap_margin": false,
-    "gap_total": false,
-    "model_margin": 2.1947113082297407,
-    "model_total": 232.38400719445545,
-    "market_margin": 3.0619753522988304,
-    "market_total": 231.19192700682433,
-    "margin": 2.801796139078103,
-    "total": 231.54955106311365,
-    "home_pts": 117.17567360109588,
-    "away_pts": 114.37387746201777,
-    "b2b_home": false,
-    "b2b_away": false,
-    "anchored_m": true,
-    "anchored_t": true,
-    "anomalies": [],
-    "players": [
+     },
      {
-      "athlete_id": "4397077",
-      "name": "Jaxson Hayes",
-      "team": "UTAH",
-      "mu": 10.08,
-      "sd": 5.86,
-      "min": 23.2,
-      "ppm": 0.397,
+      "athlete_id": "5149115",
+      "name": "Allen Graves",
+      "team": "TOR",
+      "mu": 9.47,
+      "sd": 5.74,
+      "min": 25.5,
+      "ppm": 0.377,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "4432241",
+      "name": "Jamal Shead",
+      "team": "TOR",
+      "mu": 8.87,
+      "sd": 5.64,
+      "min": 23.8,
+      "ppm": 0.378,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "4684272",
+      "name": "Ja'Kobe Walter",
+      "team": "TOR",
+      "mu": 11.3,
+      "sd": 6.04,
+      "min": 31.0,
+      "ppm": 0.37,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "4702656",
+      "name": "Alijah Martin",
+      "team": "TOR",
+      "mu": 5.15,
+      "sd": 5.05,
+      "min": 14.6,
+      "ppm": 0.359,
       "games": 19,
       "status": ""
      },
      {
-      "athlete_id": "4433627",
-      "name": "Keyonte George",
-      "team": "UTAH",
-      "mu": 23.77,
-      "sd": 8.04,
-      "min": 36.2,
+      "athlete_id": "4433249",
+      "name": "Moussa Diabate",
+      "team": "CHA",
+      "mu": 10.39,
+      "sd": 5.89,
+      "min": 31.9,
+      "ppm": 0.322,
+      "games": 17,
+      "status": ""
+     },
+     {
+      "athlete_id": "4433287",
+      "name": "Brandon Miller",
+      "team": "CHA",
+      "mu": 19.71,
+      "sd": 7.39,
+      "min": 32.3,
       "ppm": 0.601,
-      "games": 22,
+      "games": 18,
       "status": ""
      },
      {
-      "athlete_id": "5041955",
-      "name": "Darryn Peterson",
-      "team": "UTAH",
-      "mu": 19.29,
-      "sd": 7.33,
-      "min": 32.6,
-      "ppm": 0.54,
-      "games": 23,
-      "status": ""
-     },
-     {
-      "athlete_id": "4684793",
-      "name": "Kyle Filipowski",
-      "team": "UTAH",
-      "mu": 5.72,
-      "sd": 5.16,
-      "min": 12.6,
-      "ppm": 0.415,
-      "games": 16,
-      "status": ""
-     },
-     {
-      "athlete_id": "5105839",
-      "name": "Brice Sensabaugh",
-      "team": "UTAH",
-      "mu": 14.28,
-      "sd": 6.53,
-      "min": 23.4,
-      "ppm": 0.558,
-      "games": 23,
-      "status": ""
-     },
-     {
-      "athlete_id": "3133602",
-      "name": "Svi Mykhailiuk",
-      "team": "UTAH",
-      "mu": 10.23,
-      "sd": 5.88,
-      "min": 23.7,
-      "ppm": 0.395,
+      "athlete_id": "4396971",
+      "name": "Naz Reid",
+      "team": "CHA",
+      "mu": 18.5,
+      "sd": 7.2,
+      "min": 33.6,
+      "ppm": 0.543,
       "games": 20,
-      "status": "out"
-     },
-     {
-      "athlete_id": "4065663",
-      "name": "Josh Okogie",
-      "team": "UTAH",
-      "mu": 4.45,
-      "sd": 4.96,
-      "min": 17.1,
-      "ppm": 0.238,
-      "games": 22,
       "status": ""
      },
      {
-      "athlete_id": "4683766",
-      "name": "Isaiah Collier",
-      "team": "UTAH",
-      "mu": 6.72,
-      "sd": 5.32,
-      "min": 15.0,
-      "ppm": 0.41,
-      "games": 16,
-      "status": ""
-     },
-     {
-      "athlete_id": "4873138",
-      "name": "Ace Bailey",
-      "team": "UTAH",
-      "mu": 15.82,
-      "sd": 6.77,
-      "min": 31.5,
-      "ppm": 0.458,
-      "games": 23,
-      "status": ""
-     },
-     {
-      "athlete_id": "4277919",
-      "name": "Mo Bamba",
-      "team": "UTAH",
-      "mu": 8.42,
-      "sd": 5.59,
-      "min": 20.0,
-      "ppm": 0.384,
-      "games": 16,
-      "status": ""
-     },
-     {
-      "athlete_id": "4432811",
-      "name": "Josh Green",
-      "team": "UTAH",
-      "mu": 4.9,
-      "sd": 5.03,
-      "min": 19.9,
-      "ppm": 0.225,
-      "games": 20,
-      "status": "out"
-     },
-     {
-      "athlete_id": "4065673",
-      "name": "Tony Bradley",
-      "team": "UTAH",
-      "mu": 2.5,
-      "sd": 4.65,
-      "min": 11.1,
-      "ppm": 0.206,
+      "athlete_id": "3032979",
+      "name": "Dennis Schroder",
+      "team": "CHA",
+      "mu": 9.68,
+      "sd": 5.78,
+      "min": 28.9,
+      "ppm": 0.33,
       "games": 9,
       "status": ""
      },
      {
-      "athlete_id": "3134907",
-      "name": "Kyle Kuzma",
-      "team": "MIL",
-      "mu": 15.01,
-      "sd": 6.64,
-      "min": 28.9,
-      "ppm": 0.498,
-      "games": 21,
+      "athlete_id": "4602025",
+      "name": "Sion James",
+      "team": "CHA",
+      "mu": 4.92,
+      "sd": 5.01,
+      "min": 23.8,
+      "ppm": 0.204,
+      "games": 20,
       "status": ""
      },
      {
-      "athlete_id": "4432848",
-      "name": "Jaime Jaquez Jr.",
-      "team": "MIL",
-      "mu": 13.68,
-      "sd": 6.43,
-      "min": 27.1,
-      "ppm": 0.483,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "3133628",
-      "name": "Myles Turner",
-      "team": "MIL",
-      "mu": 8.2,
-      "sd": 5.56,
-      "min": 25.0,
-      "ppm": 0.314,
-      "games": 19,
-      "status": "out"
-     },
-     {
-      "athlete_id": "4395725",
-      "name": "Tyler Herro",
-      "team": "MIL",
-      "mu": 23.57,
-      "sd": 8.01,
-      "min": 33.0,
-      "ppm": 0.683,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4591725",
-      "name": "Ryan Rollins",
-      "team": "MIL",
-      "mu": 13.32,
-      "sd": 6.37,
-      "min": 27.9,
-      "ppm": 0.457,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4997526",
-      "name": "Ousmane Dieng",
-      "team": "MIL",
-      "mu": 9.13,
-      "sd": 5.71,
-      "min": 21.9,
-      "ppm": 0.398,
-      "games": 13,
-      "status": ""
-     },
-     {
-      "athlete_id": "4277922",
-      "name": "Jericho Sims",
-      "team": "MIL",
-      "mu": 1.42,
-      "sd": 4.48,
-      "min": 11.7,
-      "ppm": 0.117,
-      "games": 11,
-      "status": ""
-     },
-     {
-      "athlete_id": "5105623",
-      "name": "Kel'el Ware",
-      "team": "MIL",
-      "mu": 12.94,
-      "sd": 6.31,
-      "min": 23.6,
-      "ppm": 0.526,
-      "games": 23,
-      "status": ""
-     },
-     {
-      "athlete_id": "4397475",
-      "name": "AJ Green",
-      "team": "MIL",
-      "mu": 6.56,
-      "sd": 5.3,
-      "min": 15.3,
-      "ppm": 0.411,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "5082206",
-      "name": "Brayden Burries",
-      "team": "MIL",
-      "mu": 13.1,
-      "sd": 6.34,
-      "min": 24.6,
-      "ppm": 0.511,
-      "games": 23,
-      "status": ""
-     },
-     {
-      "athlete_id": "5214640",
-      "name": "Kasparas Jakucionis",
-      "team": "MIL",
-      "mu": 8.01,
-      "sd": 5.53,
-      "min": 15.6,
-      "ppm": 0.492,
-      "games": 18,
-      "status": "out"
-     },
-     {
-      "athlete_id": "5164559",
-      "name": "Nate Ament",
-      "team": "MIL",
-      "mu": 5.95,
-      "sd": 5.2,
-      "min": 18.0,
-      "ppm": 0.317,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4277843",
-      "name": "Gary Trent Jr.",
-      "team": "MIL",
-      "mu": 4.52,
-      "sd": 4.97,
-      "min": 13.3,
-      "ppm": 0.326,
-      "games": 10,
-      "status": ""
-     },
-     {
-      "athlete_id": "4397233",
-      "name": "Pete Nance",
-      "team": "MIL",
-      "mu": 6.3,
-      "sd": 5.26,
+      "athlete_id": "2583632",
+      "name": "Royce O'Neale",
+      "team": "CHA",
+      "mu": 4.62,
+      "sd": 4.96,
       "min": 18.7,
-      "ppm": 0.322,
-      "games": 6,
+      "ppm": 0.244,
+      "games": 18,
+      "status": ""
+     },
+     {
+      "athlete_id": "4576060",
+      "name": "Ryan Kalkbrenner",
+      "team": "CHA",
+      "mu": 4.86,
+      "sd": 5.0,
+      "min": 18.0,
+      "ppm": 0.266,
+      "games": 19,
+      "status": ""
+     },
+     {
+      "athlete_id": "3135045",
+      "name": "Grayson Allen",
+      "team": "CHA",
+      "mu": 14.17,
+      "sd": 6.5,
+      "min": 26.8,
+      "ppm": 0.52,
+      "games": 16,
+      "status": ""
+     },
+     {
+      "athlete_id": "5060701",
+      "name": "Christian Anderson",
+      "team": "CHA",
+      "mu": 8.75,
+      "sd": 5.63,
+      "min": 20.1,
+      "ppm": 0.43,
+      "games": 19,
+      "status": ""
+     },
+     {
+      "athlete_id": "5211176",
+      "name": "Tidjane Salaun",
+      "team": "CHA",
+      "mu": 4.23,
+      "sd": 4.9,
+      "min": 11.9,
+      "ppm": 0.351,
+      "games": 18,
+      "status": ""
+     },
+     {
+      "athlete_id": "5281370",
+      "name": "Hannes Steinbach",
+      "team": "CHA",
+      "mu": 4.12,
+      "sd": 4.88,
+      "min": 11.3,
+      "ppm": 0.358,
+      "games": 8,
+      "status": ""
+     },
+     {
+      "athlete_id": "4395651",
+      "name": "Coby White",
+      "team": "CHA",
+      "mu": 20.84,
+      "sd": 7.57,
+      "min": 26.7,
+      "ppm": 0.77,
+      "games": 13,
+      "status": "day-to-day"
+     },
+     {
+      "athlete_id": "4066218",
+      "name": "Grant Williams",
+      "team": "CHA",
+      "mu": 9.08,
+      "sd": 5.68,
+      "min": 21.6,
+      "ppm": 0.415,
+      "games": 7,
       "status": ""
      }
     ]
    },
    "inj": {
     "home": [
-     0.0,
-     []
-    ],
-    "away": [
-     0.9785999999999997,
+     2.829399999999999,
      [
       {
-       "name": "Kasparas Jakucionis",
+       "name": "RJ Barrett",
        "status": "out",
-       "impact": 0.8
-      },
+       "impact": 2.8
+      }
+     ]
+    ],
+    "away": [
+     0.7929599999999999,
+     [
       {
-       "name": "Myles Turner",
-       "status": "out",
-       "impact": 0.2
+       "name": "Coby White",
+       "status": "day-to-day",
+       "impact": 0.8
       }
      ]
     ]
@@ -709,38 +710,38 @@
   },
   {
    "game": {
-    "id": "401937098",
-    "start": "2026-12-06T23:00:00+00:00",
-    "home": "CLE",
-    "away": "ORL",
+    "id": "401937105",
+    "start": "2026-12-08T01:00:00+00:00",
+    "home": "CHI",
+    "away": "BKN",
     "neutral": false,
     "odds": {
      "provider": "DraftKings",
-     "spread": -1.5,
-     "total": 222.5,
-     "spread_home_line": -1.5,
-     "spread_home_odds": 1.970873786407767,
-     "spread_away_odds": 1.8547008547008548,
-     "spread_open_home_line": -3.5,
-     "total_line": 222.5,
-     "over_odds": 1.9433962264150944,
-     "under_odds": 1.8695652173913042,
-     "total_open_line": 221.5,
-     "ml_home": 1.8849557522123894,
-     "ml_away": 1.9615384615384617
+     "spread": -3.5,
+     "total": 230.5,
+     "spread_home_line": -3.5,
+     "spread_home_odds": 1.925925925925926,
+     "spread_away_odds": 1.8928571428571428,
+     "spread_open_home_line": -2.5,
+     "total_line": 230.5,
+     "over_odds": 1.925925925925926,
+     "under_odds": 1.8928571428571428,
+     "total_open_line": 233.5,
+     "ml_home": 1.6451612903225805,
+     "ml_away": 2.31
     }
    },
    "proj": {
     "gap_margin": false,
     "gap_total": false,
-    "model_margin": -0.1639805389552036,
-    "model_total": 227.22434488570707,
-    "market_margin": 0.6552724435036769,
-    "market_total": 222.04082847538524,
-    "margin": 0.40949654876601266,
-    "total": 223.5958833984818,
-    "home_pts": 112.0026899736239,
-    "away_pts": 111.59319342485789,
+    "model_margin": 2.279144291829856,
+    "model_total": 231.69029123145026,
+    "market_margin": 3.2066623637199463,
+    "market_total": 230.2949254539538,
+    "margin": 2.928406942152919,
+    "total": 230.71353518720272,
+    "home_pts": 116.82097106467782,
+    "away_pts": 113.8925641225249,
     "b2b_home": false,
     "b2b_away": false,
     "anchored_m": true,
@@ -748,1502 +749,681 @@
     "anomalies": [],
     "players": [
      {
-      "athlete_id": "4066328",
-      "name": "Jarrett Allen",
-      "team": "CLE",
-      "mu": 13.91,
-      "sd": 6.47,
-      "min": 30.2,
-      "ppm": 0.472,
-      "games": 19,
-      "status": "day-to-day"
-     },
-     {
-      "athlete_id": "3992",
-      "name": "James Harden",
-      "team": "CLE",
-      "mu": 19.59,
-      "sd": 7.37,
-      "min": 34.2,
-      "ppm": 0.588,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "3908809",
-      "name": "Donovan Mitchell",
-      "team": "CLE",
-      "mu": 25.25,
-      "sd": 8.28,
-      "min": 34.4,
-      "ppm": 0.753,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4576087",
-      "name": "Peyton Watson",
-      "team": "CLE",
-      "mu": 11.42,
-      "sd": 6.07,
-      "min": 27.5,
-      "ppm": 0.425,
+      "athlete_id": "4397189",
+      "name": "Jalen Smith",
+      "team": "CHI",
+      "mu": 15.93,
+      "sd": 6.78,
+      "min": 27.7,
+      "ppm": 0.564,
       "games": 18,
       "status": ""
      },
      {
-      "athlete_id": "2995706",
-      "name": "Mario Hezonja",
-      "team": "CLE",
-      "mu": 7.04,
-      "sd": 5.37,
-      "min": 16.4,
-      "ppm": 0.441,
+      "athlete_id": "4711294",
+      "name": "Matas Buzelis",
+      "team": "CHI",
+      "mu": 18.31,
+      "sd": 7.17,
+      "min": 30.7,
+      "ppm": 0.585,
       "games": 21,
       "status": ""
      },
      {
-      "athlete_id": "4066757",
-      "name": "Sam Merrill",
-      "team": "CLE",
-      "mu": 8.84,
-      "sd": 5.66,
-      "min": 23.9,
-      "ppm": 0.379,
-      "games": 16,
+      "athlete_id": "2595516",
+      "name": "Norman Powell",
+      "team": "CHI",
+      "mu": 21.67,
+      "sd": 7.71,
+      "min": 30.0,
+      "ppm": 0.709,
+      "games": 13,
+      "status": "out"
+     },
+     {
+      "athlete_id": "4871145",
+      "name": "Josh Giddey",
+      "team": "CHI",
+      "mu": 10.73,
+      "sd": 5.94,
+      "min": 29.0,
+      "ppm": 0.363,
+      "games": 20,
       "status": ""
      },
      {
-      "athlete_id": "4683747",
-      "name": "Jaylon Tyson",
-      "team": "CLE",
-      "mu": 7.44,
-      "sd": 5.44,
-      "min": 26.2,
-      "ppm": 0.292,
+      "athlete_id": "4066650",
+      "name": "Zach Collins",
+      "team": "CHI",
+      "mu": 3.94,
+      "sd": 4.85,
+      "min": 11.7,
+      "ppm": 0.33,
       "games": 13,
       "status": ""
      },
      {
-      "athlete_id": "5023693",
-      "name": "Tyrese Proctor",
-      "team": "CLE",
+      "athlete_id": "4432822",
+      "name": "Isaac Okoro",
+      "team": "CHI",
       "mu": 7.94,
-      "sd": 5.52,
-      "min": 21.1,
-      "ppm": 0.387,
+      "sd": 5.5,
+      "min": 26.5,
+      "ppm": 0.294,
       "games": 21,
       "status": ""
      },
      {
-      "athlete_id": "3934723",
-      "name": "Thomas Bryant",
-      "team": "CLE",
-      "mu": 6.98,
-      "sd": 5.37,
-      "min": 14.8,
-      "ppm": 0.484,
-      "games": 16,
-      "status": ""
-     },
-     {
-      "athlete_id": "5041951",
-      "name": "Meleek Thomas",
-      "team": "CLE",
-      "mu": 11.37,
-      "sd": 6.06,
-      "min": 22.1,
-      "ppm": 0.528,
-      "games": 19,
-      "status": ""
-     },
-     {
-      "athlete_id": "4702134",
-      "name": "Norchad Omier",
-      "team": "CLE",
-      "mu": 3.2,
-      "sd": 4.76,
-      "min": 12.0,
-      "ppm": 0.274,
-      "games": 7,
-      "status": "out"
-     },
-     {
-      "athlete_id": "4566434",
-      "name": "Franz Wagner",
-      "team": "ORL",
-      "mu": 26.25,
-      "sd": 8.44,
-      "min": 35.9,
-      "ppm": 0.694,
+      "athlete_id": "5242496",
+      "name": "Noa Essengue",
+      "team": "CHI",
+      "mu": 6.69,
+      "sd": 5.29,
+      "min": 14.2,
+      "ppm": 0.461,
       "games": 20,
       "status": ""
      },
      {
-      "athlete_id": "4277847",
-      "name": "Wendell Carter Jr.",
-      "team": "ORL",
-      "mu": 12.65,
-      "sd": 6.27,
-      "min": 32.9,
-      "ppm": 0.366,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "4066320",
-      "name": "Desmond Bane",
-      "team": "ORL",
-      "mu": 19.79,
-      "sd": 7.41,
-      "min": 34.2,
+      "athlete_id": "2990984",
+      "name": "Buddy Hield",
+      "team": "CHI",
+      "mu": 13.83,
+      "sd": 6.44,
+      "min": 24.6,
       "ppm": 0.551,
       "games": 19,
       "status": ""
      },
      {
-      "athlete_id": "4432165",
-      "name": "Jalen Suggs",
-      "team": "ORL",
-      "mu": 8.97,
-      "sd": 5.68,
-      "min": 27.8,
-      "ppm": 0.307,
-      "games": 12,
+      "athlete_id": "4395626",
+      "name": "Tre Jones",
+      "team": "CHI",
+      "mu": 12.94,
+      "sd": 6.3,
+      "min": 21.6,
+      "ppm": 0.587,
+      "games": 21,
       "status": ""
      },
      {
-      "athlete_id": "4278572",
-      "name": "Jamal Cain",
-      "team": "ORL",
-      "mu": 3.41,
-      "sd": 4.8,
-      "min": 10.7,
-      "ppm": 0.304,
-      "games": 16,
-      "status": ""
-     },
-     {
-      "athlete_id": "4702382",
-      "name": "Tristan da Silva",
-      "team": "ORL",
-      "mu": 15.79,
-      "sd": 6.77,
-      "min": 29.4,
-      "ppm": 0.51,
-      "games": 18,
-      "status": ""
-     },
-     {
-      "athlete_id": "6478",
-      "name": "Nikola Vucevic",
-      "team": "ORL",
-      "mu": 6.37,
-      "sd": 5.27,
-      "min": 16.7,
-      "ppm": 0.362,
-      "games": 17,
-      "status": ""
-     },
-     {
-      "athlete_id": "4348700",
-      "name": "Goga Bitadze",
-      "team": "ORL",
-      "mu": 5.47,
-      "sd": 5.12,
-      "min": 18.8,
-      "ppm": 0.277,
-      "games": 18,
-      "status": ""
-     },
-     {
-      "athlete_id": "5239561",
-      "name": "Jase Richardson",
-      "team": "ORL",
-      "mu": 3.26,
-      "sd": 4.77,
-      "min": 11.8,
-      "ppm": 0.264,
-      "games": 14,
-      "status": ""
-     },
-     {
-      "athlete_id": "3133635",
-      "name": "Jevon Carter",
-      "team": "ORL",
-      "mu": 6.29,
-      "sd": 5.25,
-      "min": 15.0,
-      "ppm": 0.397,
-      "games": 15,
-      "status": ""
-     },
-     {
-      "athlete_id": "4712849",
-      "name": "Anthony Black",
-      "team": "ORL",
-      "mu": 14.26,
-      "sd": 6.52,
-      "min": 31.2,
-      "ppm": 0.434,
-      "games": 16,
-      "status": ""
-     }
-    ]
-   },
-   "inj": {
-    "home": [
-     2.8190399999999993,
-     [
-      {
-       "name": "Jarrett Allen",
-       "status": "day-to-day",
-       "impact": 0.5
-      },
-      {
-       "name": "Nae'Qwan Tomlin",
-       "status": "out",
-       "impact": 0.2
-      },
-      {
-       "name": "Evan Mobley",
-       "status": "out",
-       "impact": 2.2
-      }
-     ]
-    ],
-    "away": [
-     0.0,
-     []
-    ]
-   }
-  },
-  {
-   "game": {
-    "id": "401937099",
-    "start": "2026-12-06T23:00:00+00:00",
-    "home": "NY",
-    "away": "WSH",
-    "neutral": false,
-    "odds": {
-     "provider": "DraftKings",
-     "spread": -9.5,
-     "total": 216.5,
-     "spread_home_line": -9.5,
-     "spread_home_odds": 1.8695652173913042,
-     "spread_away_odds": 1.9523809523809523,
-     "spread_open_home_line": -12.5,
-     "total_line": 216.5,
-     "over_odds": 1.8849557522123894,
-     "under_odds": 1.9345794392523366,
-     "total_open_line": 215.5,
-     "ml_home": 1.2136752136752136,
-     "ml_away": 4.609999999999999
-    }
-   },
-   "proj": {
-    "gap_margin": false,
-    "gap_total": false,
-    "model_margin": 15.047161802021394,
-    "model_total": 224.17947420434348,
-    "market_margin": 10.811670669995243,
-    "market_total": 216.80807299317567,
-    "margin": 12.082318009603089,
-    "total": 219.019493356526,
-    "home_pts": 115.55090568306454,
-    "away_pts": 103.46858767346146,
-    "b2b_home": false,
-    "b2b_away": false,
-    "anchored_m": true,
-    "anchored_t": true,
-    "anomalies": [],
-    "players": [
-     {
-      "athlete_id": "3934719",
-      "name": "OG Anunoby",
-      "team": "NY",
-      "mu": 17.47,
-      "sd": 7.04,
-      "min": 34.8,
-      "ppm": 0.469,
-      "games": 18,
-      "status": "day-to-day"
-     },
-     {
-      "athlete_id": "3136195",
-      "name": "Karl-Anthony Towns",
-      "team": "NY",
-      "mu": 23.28,
-      "sd": 7.96,
-      "min": 33.0,
-      "ppm": 0.66,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "3062679",
-      "name": "Josh Hart",
-      "team": "NY",
-      "mu": 8.57,
-      "sd": 5.62,
-      "min": 32.4,
-      "ppm": 0.247,
-      "games": 17,
-      "status": ""
-     },
-     {
-      "athlete_id": "3147657",
-      "name": "Mikal Bridges",
-      "team": "NY",
-      "mu": 12.23,
-      "sd": 6.2,
-      "min": 31.1,
-      "ppm": 0.368,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "3934672",
-      "name": "Jalen Brunson",
-      "team": "NY",
-      "mu": 26.92,
-      "sd": 8.54,
-      "min": 35.2,
-      "ppm": 0.714,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "6585",
-      "name": "Andre Drummond",
-      "team": "NY",
-      "mu": 3.74,
-      "sd": 4.85,
-      "min": 14.1,
-      "ppm": 0.249,
-      "games": 18,
-      "status": ""
-     },
-     {
-      "athlete_id": "3914044",
-      "name": "Landry Shamet",
-      "team": "NY",
-      "mu": 12.61,
-      "sd": 6.26,
-      "min": 29.4,
-      "ppm": 0.402,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "4277869",
-      "name": "Jose Alvarado",
-      "team": "NY",
-      "mu": 5.77,
-      "sd": 5.17,
+      "athlete_id": "4898010",
+      "name": "Jaylin Sellers",
+      "team": "CHI",
+      "mu": 6.93,
+      "sd": 5.33,
       "min": 13.0,
-      "ppm": 0.414,
-      "games": 15,
-      "status": ""
-     },
-     {
-      "athlete_id": "4431823",
-      "name": "Miles McBride",
-      "team": "NY",
-      "mu": 7.27,
-      "sd": 5.41,
-      "min": 16.9,
-      "ppm": 0.403,
-      "games": 19,
-      "status": ""
-     },
-     {
-      "athlete_id": "5211983",
-      "name": "Pacome Dadiet",
-      "team": "NY",
-      "mu": 5.08,
-      "sd": 5.06,
-      "min": 12.7,
-      "ppm": 0.375,
-      "games": 10,
-      "status": ""
-     },
-     {
-      "athlete_id": "5289900",
-      "name": "Mohamed Diawara",
-      "team": "NY",
-      "mu": 3.87,
-      "sd": 4.87,
-      "min": 10.7,
-      "ppm": 0.338,
-      "games": 12,
-      "status": ""
-     },
-     {
-      "athlete_id": "4432808",
-      "name": "James Wiseman",
-      "team": "NY",
-      "mu": 5.26,
-      "sd": 5.09,
-      "min": 13.4,
-      "ppm": 0.367,
-      "games": 12,
-      "status": ""
-     },
-     {
-      "athlete_id": "4433225",
-      "name": "Tyler Kolek",
-      "team": "NY",
-      "mu": 3.53,
-      "sd": 4.82,
-      "min": 11.1,
-      "ppm": 0.297,
-      "games": 19,
-      "status": ""
-     },
-     {
-      "athlete_id": "6583",
-      "name": "Anthony Davis",
-      "team": "WSH",
-      "mu": 24.3,
-      "sd": 8.13,
-      "min": 35.5,
-      "ppm": 0.716,
-      "games": 19,
-      "status": ""
-     },
-     {
-      "athlete_id": "5174563",
-      "name": "Kyshawn George",
-      "team": "WSH",
-      "mu": 17.4,
-      "sd": 7.02,
-      "min": 33.6,
-      "ppm": 0.542,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "5160992",
-      "name": "Alex Sarr",
-      "team": "WSH",
-      "mu": 9.71,
-      "sd": 5.8,
-      "min": 26.3,
-      "ppm": 0.386,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4277905",
-      "name": "Trae Young",
-      "team": "WSH",
-      "mu": 15.66,
-      "sd": 6.75,
-      "min": 32.5,
-      "ppm": 0.505,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "5104155",
-      "name": "Bilal Coulibaly",
-      "team": "WSH",
-      "mu": 6.09,
-      "sd": 5.22,
-      "min": 23.7,
-      "ppm": 0.269,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "6609",
-      "name": "Khris Middleton",
-      "team": "WSH",
-      "mu": 3.46,
-      "sd": 4.8,
-      "min": 13.9,
-      "ppm": 0.26,
-      "games": 14,
-      "status": ""
-     },
-     {
-      "athlete_id": "4278129",
-      "name": "Deandre Ayton",
-      "team": "WSH",
-      "mu": 2.83,
-      "sd": 4.7,
-      "min": 11.1,
-      "ppm": 0.266,
-      "games": 22,
-      "status": "day-to-day"
-     },
-     {
-      "athlete_id": "4845374",
-      "name": "Bub Carrington",
-      "team": "WSH",
-      "mu": 2.89,
-      "sd": 4.71,
-      "min": 12.3,
-      "ppm": 0.247,
-      "games": 19,
-      "status": ""
-     },
-     {
-      "athlete_id": "5238230",
-      "name": "Tre Johnson",
-      "team": "WSH",
-      "mu": 7.64,
-      "sd": 5.47,
-      "min": 17.6,
-      "ppm": 0.455,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "5144126",
-      "name": "Will Riley",
-      "team": "WSH",
-      "mu": 4.01,
-      "sd": 4.89,
-      "min": 11.9,
-      "ppm": 0.354,
-      "games": 19,
-      "status": ""
-     },
-     {
-      "athlete_id": "5142718",
-      "name": "AJ Dybantsa",
-      "team": "WSH",
-      "mu": 16.95,
-      "sd": 6.95,
-      "min": 35.1,
-      "ppm": 0.505,
-      "games": 18,
-      "status": ""
-     }
-    ]
-   },
-   "inj": {
-    "home": [
-     0.3981599999999998,
-     [
-      {
-       "name": "OG Anunoby",
-       "status": "day-to-day",
-       "impact": 0.4
-      }
-     ]
-    ],
-    "away": [
-     1.5539999999999996,
-     [
-      {
-       "name": "Tristan Vukcevic",
-       "status": "out",
-       "impact": 1.3
-      },
-      {
-       "name": "Jamir Watkins",
-       "status": "out",
-       "impact": 0.3
-      }
-     ]
-    ]
-   }
-  },
-  {
-   "game": {
-    "id": "401937100",
-    "start": "2026-12-07T00:00:00+00:00",
-    "home": "MIN",
-    "away": "LAC",
-    "neutral": false,
-    "odds": {
-     "provider": "DraftKings",
-     "spread": -8.5,
-     "total": 215.5,
-     "spread_home_line": -8.5,
-     "spread_home_odds": 1.8928571428571428,
-     "spread_away_odds": 1.925925925925926,
-     "spread_open_home_line": -7.5,
-     "total_line": 215.5,
-     "over_odds": 1.8849557522123894,
-     "under_odds": 1.9345794392523366,
-     "total_open_line": 221.5,
-     "ml_home": 1.2793296089385475,
-     "ml_away": 3.86
-    }
-   },
-   "proj": {
-    "gap_margin": false,
-    "gap_total": false,
-    "model_margin": 5.802983237951617,
-    "model_total": 222.83605265341103,
-    "market_margin": 9.225098571965248,
-    "market_total": 215.80807299317567,
-    "margin": 8.198463971761159,
-    "total": 217.91646689124627,
-    "home_pts": 113.05746543150372,
-    "away_pts": 104.85900145974256,
-    "b2b_home": false,
-    "b2b_away": false,
-    "anchored_m": true,
-    "anchored_t": true,
-    "anomalies": [],
-    "players": [
-     {
-      "athlete_id": "4431671",
-      "name": "Jaden McDaniels",
-      "team": "MIN",
-      "mu": 17.69,
-      "sd": 7.07,
-      "min": 33.5,
-      "ppm": 0.534,
-      "games": 23,
-      "status": ""
-     },
-     {
-      "athlete_id": "4433247",
-      "name": "Jonathan Kuminga",
-      "team": "MIN",
-      "mu": 14.49,
-      "sd": 6.56,
-      "min": 32.9,
-      "ppm": 0.444,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "3032976",
-      "name": "Rudy Gobert",
-      "team": "MIN",
-      "mu": 8.88,
-      "sd": 5.67,
-      "min": 29.5,
-      "ppm": 0.303,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4432816",
-      "name": "LaMelo Ball",
-      "team": "MIN",
-      "mu": 17.47,
-      "sd": 7.04,
-      "min": 29.6,
-      "ppm": 0.596,
-      "games": 19,
-      "status": "out"
-     },
-     {
-      "athlete_id": "3136196",
-      "name": "Trey Lyles",
-      "team": "MIN",
-      "mu": 7.07,
-      "sd": 5.38,
-      "min": 20.9,
-      "ppm": 0.342,
-      "games": 23,
-      "status": ""
-     },
-     {
-      "athlete_id": "5279133",
-      "name": "Joan Beringer",
-      "team": "MIN",
-      "mu": 5.89,
-      "sd": 5.19,
-      "min": 20.2,
-      "ppm": 0.294,
-      "games": 23,
-      "status": ""
-     },
-     {
-      "athlete_id": "4397002",
-      "name": "Ayo Dosunmu",
-      "team": "MIN",
-      "mu": 18.66,
-      "sd": 7.23,
-      "min": 33.7,
-      "ppm": 0.56,
-      "games": 23,
-      "status": ""
-     },
-     {
-      "athlete_id": "4432847",
-      "name": "Terrence Shannon Jr.",
-      "team": "MIN",
-      "mu": 14.54,
-      "sd": 6.57,
-      "min": 26.3,
-      "ppm": 0.558,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "4592492",
-      "name": "Bones Hyland",
-      "team": "MIN",
-      "mu": 14.05,
-      "sd": 6.49,
-      "min": 19.6,
-      "ppm": 0.722,
-      "games": 23,
-      "status": ""
-     },
-     {
-      "athlete_id": "4592979",
-      "name": "Zyon Pullin",
-      "team": "MIN",
-      "mu": 4.63,
-      "sd": 4.99,
-      "min": 11.2,
-      "ppm": 0.419,
-      "games": 8,
-      "status": ""
-     },
-     {
-      "athlete_id": "3936099",
-      "name": "Derrick Jones Jr.",
-      "team": "LAC",
-      "mu": 10.93,
-      "sd": 5.99,
-      "min": 27.7,
-      "ppm": 0.406,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "4066648",
-      "name": "Rui Hachimura",
-      "team": "LAC",
-      "mu": 15.12,
-      "sd": 6.66,
-      "min": 31.5,
-      "ppm": 0.493,
-      "games": 18,
-      "status": ""
-     },
-     {
-      "athlete_id": "4432170",
-      "name": "Isaiah Jackson",
-      "team": "LAC",
-      "mu": 6.94,
-      "sd": 5.36,
-      "min": 14.3,
-      "ppm": 0.499,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "2991139",
-      "name": "Kris Dunn",
-      "team": "LAC",
-      "mu": 6.08,
-      "sd": 5.22,
-      "min": 23.5,
-      "ppm": 0.265,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4396907",
-      "name": "Darius Garland",
-      "team": "LAC",
-      "mu": 18.3,
-      "sd": 7.17,
-      "min": 31.0,
-      "ppm": 0.606,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "3448",
-      "name": "Brook Lopez",
-      "team": "LAC",
-      "mu": 14.32,
-      "sd": 6.53,
-      "min": 24.2,
-      "ppm": 0.608,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4702352",
-      "name": "Kobe Sanders",
-      "team": "LAC",
-      "mu": 5.08,
-      "sd": 5.06,
-      "min": 16.1,
-      "ppm": 0.324,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "5106258",
-      "name": "Gradey Dick",
-      "team": "LAC",
-      "mu": 5.5,
-      "sd": 5.13,
-      "min": 13.5,
-      "ppm": 0.417,
-      "games": 17,
-      "status": ""
-     },
-     {
-      "athlete_id": "5254165",
-      "name": "Keaton Wagler",
-      "team": "LAC",
-      "mu": 10.53,
-      "sd": 5.93,
-      "min": 20.0,
-      "ppm": 0.54,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4065778",
-      "name": "Max Strus",
-      "team": "LAC",
-      "mu": 7.46,
-      "sd": 5.44,
-      "min": 25.7,
-      "ppm": 0.299,
-      "games": 15,
-      "status": ""
-     }
-    ]
-   },
-   "inj": {
-    "home": [
-     3.311000000000001,
-     [
-      {
-       "name": "LaMelo Ball",
-       "status": "out",
-       "impact": 2.5
-      },
-      {
-       "name": "Donte DiVincenzo",
-       "status": "out",
-       "impact": 0.8
-      }
-     ]
-    ],
-    "away": [
-     0.7405999999999999,
-     [
-      {
-       "name": "Jordan Miller",
-       "status": "out",
-       "impact": 0.7
-      }
-     ]
-    ]
-   }
-  },
-  {
-   "game": {
-    "id": "401937101",
-    "start": "2026-12-07T00:00:00+00:00",
-    "home": "OKC",
-    "away": "LAL",
-    "neutral": false,
-    "odds": {
-     "provider": "DraftKings",
-     "spread": -1.5,
-     "total": 223.5,
-     "spread_home_line": -1.5,
-     "spread_home_odds": 1.970873786407767,
-     "spread_away_odds": 1.847457627118644,
-     "spread_open_home_line": 2.5,
-     "total_line": 223.5,
-     "over_odds": 1.9090909090909092,
-     "under_odds": 1.9090909090909092,
-     "total_open_line": 223.5,
-     "ml_home": 1.8849557522123894,
-     "ml_away": 1.9523809523809523
-    }
-   },
-   "proj": {
-    "gap_margin": false,
-    "gap_total": false,
-    "model_margin": 3.655098311775168,
-    "model_total": 225.5445420012872,
-    "market_margin": 0.6163814977360219,
-    "market_total": 223.5,
-    "margin": 1.5279965419477661,
-    "total": 224.11336260038615,
-    "home_pts": 112.82067957116696,
-    "away_pts": 111.29268302921919,
-    "b2b_home": false,
-    "b2b_away": false,
-    "anchored_m": true,
-    "anchored_t": true,
-    "anomalies": [],
-    "players": [
-     {
-      "athlete_id": "4222252",
-      "name": "Isaiah Hartenstein",
-      "team": "OKC",
-      "mu": 7.77,
-      "sd": 5.49,
-      "min": 27.9,
-      "ppm": 0.275,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "4278073",
-      "name": "Shai Gilgeous-Alexander",
-      "team": "OKC",
-      "mu": 33.67,
-      "sd": 9.62,
-      "min": 35.3,
-      "ppm": 0.944,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4432823",
-      "name": "Jaylin Williams",
-      "team": "OKC",
-      "mu": 2.65,
-      "sd": 4.68,
-      "min": 15.2,
-      "ppm": 0.173,
-      "games": 9,
-      "status": "out"
-     },
-     {
-      "athlete_id": "5174983",
-      "name": "Aday Mara",
-      "team": "OKC",
-      "mu": 11.41,
-      "sd": 6.07,
-      "min": 23.9,
-      "ppm": 0.472,
-      "games": 17,
-      "status": ""
-     },
-     {
-      "athlete_id": "2991350",
-      "name": "Alex Caruso",
-      "team": "OKC",
-      "mu": 10.84,
-      "sd": 5.98,
-      "min": 22.8,
-      "ppm": 0.469,
-      "games": 16,
-      "status": ""
-     },
-     {
-      "athlete_id": "3133626",
-      "name": "Kenrich Williams",
-      "team": "OKC",
-      "mu": 9.62,
-      "sd": 5.79,
-      "min": 23.5,
-      "ppm": 0.405,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "4683778",
-      "name": "Jared McCain",
-      "team": "OKC",
-      "mu": 14.65,
-      "sd": 6.59,
-      "min": 28.9,
-      "ppm": 0.501,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "4900671",
-      "name": "Ajay Mitchell",
-      "team": "OKC",
-      "mu": 17.99,
-      "sd": 7.12,
-      "min": 30.8,
-      "ppm": 0.578,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "5241364",
-      "name": "Bennett Stirtz",
-      "team": "OKC",
-      "mu": 8.86,
-      "sd": 5.66,
-      "min": 21.5,
-      "ppm": 0.407,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "4702384",
-      "name": "Nique Clifford",
-      "team": "OKC",
-      "mu": 4.26,
-      "sd": 4.93,
-      "min": 15.0,
-      "ppm": 0.281,
-      "games": 12,
-      "status": ""
-     },
-     {
-      "athlete_id": "4432185",
-      "name": "Micah Peavy",
-      "team": "OKC",
-      "mu": 3.66,
-      "sd": 4.84,
-      "min": 19.4,
-      "ppm": 0.186,
-      "games": 16,
-      "status": ""
-     },
-     {
-      "athlete_id": "5105800",
-      "name": "Josh Dix",
-      "team": "OKC",
-      "mu": 3.32,
-      "sd": 4.78,
-      "min": 16.2,
-      "ppm": 0.203,
-      "games": 10,
-      "status": ""
-     },
-     {
-      "athlete_id": "4433137",
-      "name": "Ziaire Williams",
-      "team": "LAL",
-      "mu": 8.02,
-      "sd": 5.53,
-      "min": 21.0,
-      "ppm": 0.392,
-      "games": 19,
-      "status": ""
-     },
-     {
-      "athlete_id": "4433136",
-      "name": "Walker Kessler",
-      "team": "LAL",
-      "mu": 12.7,
-      "sd": 6.28,
-      "min": 32.5,
-      "ppm": 0.401,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "3907498",
-      "name": "Matisse Thybulle",
-      "team": "LAL",
-      "mu": 6.58,
-      "sd": 5.3,
-      "min": 22.2,
-      "ppm": 0.304,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "3945274",
-      "name": "Luka Doncic",
-      "team": "LAL",
-      "mu": 35.08,
-      "sd": 9.84,
-      "min": 36.8,
-      "ppm": 0.977,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "4066457",
-      "name": "Austin Reaves",
-      "team": "LAL",
-      "mu": 23.21,
-      "sd": 7.95,
-      "min": 36.9,
-      "ppm": 0.646,
-      "games": 16,
-      "status": ""
-     },
-     {
-      "athlete_id": "3155535",
-      "name": "Kevon Looney",
-      "team": "LAL",
-      "mu": 2.26,
-      "sd": 4.61,
-      "min": 10.3,
-      "ppm": 0.225,
-      "games": 6,
-      "status": ""
-     },
-     {
-      "athlete_id": "4278580",
-      "name": "Sandro Mamukelashvili",
-      "team": "LAL",
-      "mu": 7.75,
-      "sd": 5.49,
-      "min": 20.0,
-      "ppm": 0.397,
-      "games": 22,
-      "status": ""
-     },
-     {
-      "athlete_id": "4592691",
-      "name": "Jake LaRavia",
-      "team": "LAL",
-      "mu": 6.12,
-      "sd": 5.23,
-      "min": 26.6,
-      "ppm": 0.237,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4397014",
-      "name": "Quentin Grimes",
-      "team": "LAL",
-      "mu": 11.99,
-      "sd": 6.16,
-      "min": 29.0,
-      "ppm": 0.425,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "4277811",
-      "name": "Collin Sexton",
-      "team": "LAL",
-      "mu": 9.12,
-      "sd": 5.71,
-      "min": 16.6,
-      "ppm": 0.564,
-      "games": 21,
-      "status": ""
-     }
-    ]
-   },
-   "inj": {
-    "home": [
-     0.0,
-     []
-    ],
-    "away": [
-     0.0,
-     []
-    ]
-   }
-  },
-  {
-   "game": {
-    "id": "401937102",
-    "start": "2026-12-07T02:00:00+00:00",
-    "home": "DEN",
-    "away": "SAC",
-    "neutral": false,
-    "odds": {
-     "provider": "DraftKings",
-     "spread": -14.5,
-     "total": 230.5,
-     "spread_home_line": -14.5,
-     "spread_home_odds": 1.9345794392523366,
-     "spread_away_odds": 1.8849557522123894,
-     "spread_open_home_line": -14.5,
-     "total_line": 230.5,
-     "over_odds": 1.925925925925926,
-     "under_odds": 1.8928571428571428,
-     "total_open_line": 228.5,
-     "ml_home": 1.1063829787234043,
-     "ml_away": 7.3
-    }
-   },
-   "proj": {
-    "gap_margin": false,
-    "gap_total": false,
-    "model_margin": 14.300336179076407,
-    "model_total": 232.51277759446182,
-    "market_margin": 15.214291975673074,
-    "market_total": 230.2946675104807,
-    "margin": 14.940105236694073,
-    "total": 230.96010053567505,
-    "home_pts": 122.95010288618457,
-    "away_pts": 108.00999764949049,
-    "b2b_home": false,
-    "b2b_away": false,
-    "anchored_m": true,
-    "anchored_t": true,
-    "anomalies": [],
-    "players": [
-     {
-      "athlete_id": "3064290",
-      "name": "Aaron Gordon",
-      "team": "DEN",
-      "mu": 11.23,
-      "sd": 6.04,
-      "min": 27.8,
-      "ppm": 0.369,
-      "games": 19,
-      "status": ""
-     },
-     {
-      "athlete_id": "3138196",
-      "name": "Cameron Johnson",
-      "team": "DEN",
-      "mu": 14.78,
-      "sd": 6.61,
-      "min": 30.7,
-      "ppm": 0.44,
-      "games": 17,
-      "status": ""
-     },
-     {
-      "athlete_id": "3112335",
-      "name": "Nikola Jokic",
-      "team": "DEN",
-      "mu": 26.55,
-      "sd": 8.48,
-      "min": 37.4,
-      "ppm": 0.649,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "3936299",
-      "name": "Jamal Murray",
-      "team": "DEN",
-      "mu": 29.6,
-      "sd": 8.97,
-      "min": 36.4,
-      "ppm": 0.743,
-      "games": 19,
-      "status": ""
-     },
-     {
-      "athlete_id": "4431767",
-      "name": "Christian Braun",
-      "team": "DEN",
-      "mu": 14.85,
-      "sd": 6.62,
-      "min": 32.7,
-      "ppm": 0.414,
-      "games": 19,
-      "status": ""
-     },
-     {
-      "athlete_id": "4277848",
-      "name": "Marvin Bagley III",
-      "team": "DEN",
-      "mu": 6.36,
-      "sd": 5.27,
-      "min": 12.6,
-      "ppm": 0.462,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "4565698",
-      "name": "Bryce Hopkins",
-      "team": "DEN",
-      "mu": 4.52,
-      "sd": 4.97,
-      "min": 13.1,
-      "ppm": 0.316,
-      "games": 9,
-      "status": ""
-     },
-     {
-      "athlete_id": "4698719",
-      "name": "Trevon Brazile",
-      "team": "DEN",
-      "mu": 5.15,
-      "sd": 5.07,
-      "min": 15.1,
-      "ppm": 0.312,
-      "games": 20,
-      "status": ""
-     },
-     {
-      "athlete_id": "3978",
-      "name": "DeMar DeRozan",
-      "team": "DEN",
-      "mu": 9.18,
-      "sd": 5.72,
-      "min": 19.0,
-      "ppm": 0.441,
-      "games": 18,
-      "status": ""
-     },
-     {
-      "athlete_id": "3135046",
-      "name": "Tyus Jones",
-      "team": "DEN",
-      "mu": 2.22,
-      "sd": 4.61,
-      "min": 10.7,
-      "ppm": 0.189,
-      "games": 17,
-      "status": ""
-     },
-     {
-      "athlete_id": "4433629",
-      "name": "Ryan Nembhard",
-      "team": "DEN",
-      "mu": 5.13,
-      "sd": 5.07,
-      "min": 17.0,
-      "ppm": 0.276,
+      "ppm": 0.523,
       "games": 7,
       "status": ""
      },
      {
-      "athlete_id": "4592427",
-      "name": "Spencer Jones",
-      "team": "DEN",
-      "mu": 3.45,
-      "sd": 4.8,
-      "min": 17.2,
-      "ppm": 0.183,
-      "games": 11,
-      "status": "out"
+      "athlete_id": "4431687",
+      "name": "Patrick Williams",
+      "team": "CHI",
+      "mu": 6.51,
+      "sd": 5.27,
+      "min": 18.5,
+      "ppm": 0.345,
+      "games": 14,
+      "status": ""
      },
      {
-      "athlete_id": "3155942",
-      "name": "Domantas Sabonis",
-      "team": "SAC",
-      "mu": 15.04,
-      "sd": 6.65,
-      "min": 30.3,
-      "ppm": 0.478,
+      "athlete_id": "4683750",
+      "name": "Jordan Hawkins",
+      "team": "CHI",
+      "mu": 8.92,
+      "sd": 5.65,
+      "min": 18.8,
+      "ppm": 0.465,
+      "games": 13,
+      "status": ""
+     },
+     {
+      "athlete_id": "4278067",
+      "name": "Nic Claxton",
+      "team": "CHI",
+      "mu": 7.71,
+      "sd": 5.46,
+      "min": 20.4,
+      "ppm": 0.37,
+      "games": 11,
+      "status": ""
+     },
+     {
+      "athlete_id": "3064514",
+      "name": "Julius Randle",
+      "team": "BKN",
+      "mu": 23.5,
+      "sd": 8.0,
+      "min": 34.3,
+      "ppm": 0.657,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "4278104",
+      "name": "Michael Porter Jr.",
+      "team": "BKN",
+      "mu": 21.59,
+      "sd": 7.69,
+      "min": 34.9,
+      "ppm": 0.594,
       "games": 20,
       "status": ""
      },
      {
-      "athlete_id": "4065732",
-      "name": "De'Andre Hunter",
-      "team": "SAC",
-      "mu": 14.55,
-      "sd": 6.57,
-      "min": 35.6,
-      "ppm": 0.394,
-      "games": 19,
+      "athlete_id": "4432194",
+      "name": "Day'Ron Sharpe",
+      "team": "BKN",
+      "mu": 10.81,
+      "sd": 5.96,
+      "min": 26.0,
+      "ppm": 0.4,
+      "games": 21,
       "status": ""
      },
      {
-      "athlete_id": "4594327",
-      "name": "Keegan Murray",
-      "team": "SAC",
-      "mu": 11.48,
-      "sd": 6.08,
-      "min": 32.0,
-      "ppm": 0.346,
-      "games": 14,
+      "athlete_id": "4702177",
+      "name": "Keon Ellis",
+      "team": "BKN",
+      "mu": 4.75,
+      "sd": 4.98,
+      "min": 19.1,
+      "ppm": 0.239,
+      "games": 20,
       "status": ""
      },
      {
-      "athlete_id": "3064440",
-      "name": "Zach LaVine",
-      "team": "SAC",
-      "mu": 20.17,
-      "sd": 7.47,
-      "min": 32.6,
-      "ppm": 0.597,
-      "games": 16,
+      "athlete_id": "5175643",
+      "name": "Egor Demin",
+      "team": "BKN",
+      "mu": 10.93,
+      "sd": 5.98,
+      "min": 22.0,
+      "ppm": 0.478,
+      "games": 15,
+      "status": "day-to-day"
+     },
+     {
+      "athlete_id": "4712896",
+      "name": "Noah Clowney",
+      "team": "BKN",
+      "mu": 9.32,
+      "sd": 5.72,
+      "min": 23.2,
+      "ppm": 0.385,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "5174655",
+      "name": "Chaney Johnson",
+      "team": "BKN",
+      "mu": 3.5,
+      "sd": 4.78,
+      "min": 12.6,
+      "ppm": 0.267,
+      "games": 15,
+      "status": ""
+     },
+     {
+      "athlete_id": "3150844",
+      "name": "Moritz Wagner",
+      "team": "BKN",
+      "mu": 8.77,
+      "sd": 5.63,
+      "min": 15.4,
+      "ppm": 0.547,
+      "games": 17,
       "status": "out"
      },
      {
-      "athlete_id": "5142620",
-      "name": "Darius Acuff Jr.",
-      "team": "SAC",
-      "mu": 25.93,
-      "sd": 8.38,
-      "min": 36.7,
-      "ppm": 0.681,
-      "games": 21,
+      "athlete_id": "5101761",
+      "name": "Mikel Brown Jr.",
+      "team": "BKN",
+      "mu": 14.34,
+      "sd": 6.53,
+      "min": 26.0,
+      "ppm": 0.53,
+      "games": 17,
       "status": ""
      },
      {
-      "athlete_id": "4431679",
-      "name": "Precious Achiuwa",
-      "team": "SAC",
-      "mu": 8.78,
-      "sd": 5.65,
-      "min": 19.3,
-      "ppm": 0.438,
-      "games": 18,
-      "status": ""
-     },
-     {
-      "athlete_id": "4279318",
-      "name": "Daeqwon Plowden",
-      "team": "SAC",
-      "mu": 3.31,
-      "sd": 4.78,
-      "min": 11.5,
-      "ppm": 0.277,
+      "athlete_id": "5279130",
+      "name": "Nolan Traore",
+      "team": "BKN",
+      "mu": 13.73,
+      "sd": 6.43,
+      "min": 22.7,
+      "ppm": 0.58,
       "games": 14,
-      "status": ""
+      "status": "out"
      },
      {
-      "athlete_id": "5106058",
-      "name": "Emanuel Sharp",
-      "team": "SAC",
-      "mu": 6.59,
-      "sd": 5.3,
-      "min": 19.2,
-      "ppm": 0.331,
-      "games": 21,
-      "status": ""
-     },
-     {
-      "athlete_id": "4395650",
-      "name": "Leaky Black",
-      "team": "SAC",
-      "mu": 4.05,
-      "sd": 4.9,
-      "min": 17.3,
-      "ppm": 0.226,
+      "athlete_id": "5107173",
+      "name": "Danny Wolf",
+      "team": "BKN",
+      "mu": 8.94,
+      "sd": 5.66,
+      "min": 23.9,
+      "ppm": 0.359,
       "games": 16,
       "status": ""
      },
      {
-      "athlete_id": "4066262",
-      "name": "Malik Monk",
-      "team": "SAC",
-      "mu": 9.07,
-      "sd": 5.7,
-      "min": 17.6,
-      "ppm": 0.496,
-      "games": 18,
-      "status": ""
-     },
-     {
-      "athlete_id": "4433174",
-      "name": "Dylan Cardwell",
-      "team": "SAC",
-      "mu": 3.57,
-      "sd": 4.82,
-      "min": 14.3,
-      "ppm": 0.24,
-      "games": 14,
+      "athlete_id": "4702670",
+      "name": "Grant Nelson",
+      "team": "BKN",
+      "mu": 1.9,
+      "sd": 4.52,
+      "min": 15.5,
+      "ppm": 0.118,
+      "games": 6,
       "status": ""
      }
     ]
    },
    "inj": {
     "home": [
-     0.0,
-     []
-    ],
-    "away": [
-     2.1924,
+     5.1646,
      [
       {
-       "name": "Zach LaVine",
+       "name": "Norman Powell",
        "status": "out",
-       "impact": 2.2
+       "impact": 2.8
+      },
+      {
+       "name": "Caleb Wilson",
+       "status": "out",
+       "impact": 2.4
+      }
+     ]
+    ],
+    "away": [
+     2.761780000000001,
+     [
+      {
+       "name": "Egor Demin",
+       "status": "day-to-day",
+       "impact": 0.2
+      },
+      {
+       "name": "Moritz Wagner",
+       "status": "out",
+       "impact": 1.0
+      },
+      {
+       "name": "Nolan Traore",
+       "status": "out",
+       "impact": 1.5
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "game": {
+    "id": "401937106",
+    "start": "2026-12-08T01:00:00+00:00",
+    "home": "NO",
+    "away": "GS",
+    "neutral": false,
+    "odds": {
+     "provider": "DraftKings",
+     "spread": 3.5,
+     "total": 230.5,
+     "spread_home_line": 3.5,
+     "spread_home_odds": 1.8695652173913042,
+     "spread_away_odds": 1.9433962264150944,
+     "spread_open_home_line": 3.5,
+     "total_line": 230.5,
+     "over_odds": 1.8849557522123894,
+     "under_odds": 1.9345794392523366,
+     "total_open_line": 228.5,
+     "ml_home": 2.24,
+     "ml_away": 1.6756756756756757
+    }
+   },
+   "proj": {
+    "gap_margin": true,
+    "gap_total": false,
+    "model_margin": 9.53466252291146,
+    "model_total": 226.86082728651203,
+    "market_margin": -2.8880364992408833,
+    "market_total": 230.80768598468023,
+    "margin": 0.8387732074048202,
+    "total": 229.62362837522977,
+    "home_pts": 115.23120079131729,
+    "away_pts": 114.39242758391248,
+    "b2b_home": false,
+    "b2b_away": false,
+    "anchored_m": true,
+    "anchored_t": true,
+    "anomalies": [],
+    "players": [
+     {
+      "athlete_id": "4395628",
+      "name": "Zion Williamson",
+      "team": "NO",
+      "mu": 23.99,
+      "sd": 8.08,
+      "min": 34.1,
+      "ppm": 0.684,
+      "games": 20,
+      "status": ""
+     },
+     {
+      "athlete_id": "4397688",
+      "name": "Trey Murphy III",
+      "team": "NO",
+      "mu": 19.2,
+      "sd": 7.31,
+      "min": 33.8,
+      "ppm": 0.552,
+      "games": 14,
+      "status": ""
+     },
+     {
+      "athlete_id": "5061589",
+      "name": "Yves Missi",
+      "team": "NO",
+      "mu": 4.45,
+      "sd": 4.93,
+      "min": 21.6,
+      "ppm": 0.2,
+      "games": 11,
+      "status": ""
+     },
+     {
+      "athlete_id": "5144091",
+      "name": "Jeremiah Fears",
+      "team": "NO",
+      "mu": 17.62,
+      "sd": 7.05,
+      "min": 33.5,
+      "ppm": 0.51,
+      "games": 23,
+      "status": ""
+     },
+     {
+      "athlete_id": "4277813",
+      "name": "Herbert Jones",
+      "team": "NO",
+      "mu": 7.04,
+      "sd": 5.35,
+      "min": 27.8,
+      "ppm": 0.246,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "4397136",
+      "name": "Saddiq Bey",
+      "team": "NO",
+      "mu": 15.88,
+      "sd": 6.77,
+      "min": 31.8,
+      "ppm": 0.485,
+      "games": 23,
+      "status": ""
+     },
+     {
+      "athlete_id": "4869780",
+      "name": "Derik Queen",
+      "team": "NO",
+      "mu": 12.59,
+      "sd": 6.24,
+      "min": 21.9,
+      "ppm": 0.558,
+      "games": 23,
+      "status": ""
+     },
+     {
+      "athlete_id": "4277956",
+      "name": "Jordan Poole",
+      "team": "NO",
+      "mu": 14.28,
+      "sd": 6.52,
+      "min": 22.9,
+      "ppm": 0.605,
+      "games": 17,
+      "status": ""
+     },
+     {
+      "athlete_id": "4683634",
+      "name": "Bennedict Mathurin",
+      "team": "NO",
+      "mu": 3.8,
+      "sd": 4.83,
+      "min": 11.4,
+      "ppm": 0.324,
+      "games": 13,
+      "status": "day-to-day"
+     },
+     {
+      "athlete_id": "4431675",
+      "name": "Trendon Watford",
+      "team": "NO",
+      "mu": 6.22,
+      "sd": 5.22,
+      "min": 20.0,
+      "ppm": 0.303,
+      "games": 10,
+      "status": ""
+     },
+     {
+      "athlete_id": "4997538",
+      "name": "Karlo Matkovic",
+      "team": "NO",
+      "mu": 4.35,
+      "sd": 4.92,
+      "min": 13.3,
+      "ppm": 0.318,
+      "games": 20,
+      "status": "day-to-day"
+     },
+     {
+      "athlete_id": "3442",
+      "name": "DeAndre Jordan",
+      "team": "NO",
+      "mu": 5.35,
+      "sd": 5.08,
+      "min": 18.9,
+      "ppm": 0.275,
+      "games": 6,
+      "status": ""
+     },
+     {
+      "athlete_id": "4576086",
+      "name": "Bryce McGowens",
+      "team": "NO",
+      "mu": 10.11,
+      "sd": 5.85,
+      "min": 20.0,
+      "ppm": 0.49,
+      "games": 11,
+      "status": ""
+     },
+     {
+      "athlete_id": "4703115",
+      "name": "Jaron Pierre Jr.",
+      "team": "NO",
+      "mu": 6.51,
+      "sd": 5.27,
+      "min": 14.8,
+      "ppm": 0.428,
+      "games": 7,
+      "status": ""
+     },
+     {
+      "athlete_id": "6589",
+      "name": "Draymond Green",
+      "team": "GS",
+      "mu": 4.56,
+      "sd": 4.95,
+      "min": 25.3,
+      "ppm": 0.17,
+      "games": 18,
+      "status": ""
+     },
+     {
+      "athlete_id": "4997536",
+      "name": "Gui Santos",
+      "team": "GS",
+      "mu": 8.32,
+      "sd": 5.56,
+      "min": 19.0,
+      "ppm": 0.412,
+      "games": 18,
+      "status": ""
+     },
+     {
+      "athlete_id": "5175737",
+      "name": "Yaxel Lendeborg",
+      "team": "GS",
+      "mu": 20.58,
+      "sd": 7.53,
+      "min": 32.6,
+      "ppm": 0.595,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "4066436",
+      "name": "De'Anthony Melton",
+      "team": "GS",
+      "mu": 10.92,
+      "sd": 5.97,
+      "min": 24.7,
+      "ppm": 0.417,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "2990969",
+      "name": "Georges Niang",
+      "team": "GS",
+      "mu": 6.51,
+      "sd": 5.27,
+      "min": 16.4,
+      "ppm": 0.375,
+      "games": 21,
+      "status": ""
+     },
+     {
+      "athlete_id": "3213",
+      "name": "Al Horford",
+      "team": "GS",
+      "mu": 4.09,
+      "sd": 4.88,
+      "min": 16.4,
+      "ppm": 0.235,
+      "games": 18,
+      "status": ""
+     },
+     {
+      "athlete_id": "3134903",
+      "name": "Gary Payton II",
+      "team": "GS",
+      "mu": 5.54,
+      "sd": 5.11,
+      "min": 14.6,
+      "ppm": 0.358,
+      "games": 19,
+      "status": ""
+     },
+     {
+      "athlete_id": "4397040",
+      "name": "Brandon Williams",
+      "team": "GS",
+      "mu": 10.87,
+      "sd": 5.97,
+      "min": 14.9,
+      "ppm": 0.687,
+      "games": 14,
+      "status": ""
+     },
+     {
+      "athlete_id": "4433149",
+      "name": "LJ Cryer",
+      "team": "GS",
+      "mu": 7.17,
+      "sd": 5.37,
+      "min": 12.1,
+      "ppm": 0.559,
+      "games": 14,
+      "status": ""
+     },
+     {
+      "athlete_id": "4897262",
+      "name": "Will Richard",
+      "team": "GS",
+      "mu": 6.26,
+      "sd": 5.23,
+      "min": 18.0,
+      "ppm": 0.328,
+      "games": 20,
+      "status": ""
+     },
+     {
+      "athlete_id": "4709138",
+      "name": "Brandin Podziemski",
+      "team": "GS",
+      "mu": 17.89,
+      "sd": 7.1,
+      "min": 33.3,
+      "ppm": 0.506,
+      "games": 19,
+      "status": ""
+     },
+     {
+      "athlete_id": "4397886",
+      "name": "Charles Bassey",
+      "team": "GS",
+      "mu": 11.63,
+      "sd": 6.09,
+      "min": 20.5,
+      "ppm": 0.534,
+      "games": 19,
+      "status": ""
+     }
+    ]
+   },
+   "inj": {
+    "home": [
+     0.015539999999999892,
+     [
+      {
+       "name": "Karlo Matkovic",
+       "status": "day-to-day",
+       "impact": 0.0
+      }
+     ]
+    ],
+    "away": [
+     12.0,
+     [
+      {
+       "name": "Stephen Curry",
+       "status": "out",
+       "impact": 5.5
+      },
+      {
+       "name": "Kristaps Porzingis",
+       "status": "out",
+       "impact": 2.7
+      },
+      {
+       "name": "Moses Moody",
+       "status": "out",
+       "impact": 0.9
+      },
+      {
+       "name": "Jimmy Butler III",
+       "status": "out",
+       "impact": 3.2
       }
      ]
     ]
