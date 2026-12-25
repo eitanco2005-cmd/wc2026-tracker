@@ -1,5 +1,9 @@
 # NBA × Winner (ווינר) — betting project
 
+> **STOPPED 25/12/2026 at Ethan's request.** Workflow `nba-winner.yml` disabled (`gh workflow disable`), scheduled task
+> `nba-winner-daily-picks` paused. Final balance 926 ₪ (9 bets: 2 W, 7 L). Don't run picks or re-enable anything
+> unless Ethan asks. To restart: `gh workflow enable nba-winner.yml` + resume the task in the app.
+
 Daily NBA bet recommendations against Winner (Israel's state sports-betting operator, winner.co.il), run as a bankroll
 "project" with a start balance, profit target and stop-loss. Owner: Ethan. Talk to him in Hebrew, keep it short.
 
